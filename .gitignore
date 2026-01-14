@@ -1,0 +1,63 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE Files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Personal Learning Documentation (DO NOT PUSH)
+TESTIMONIALS_GUIDE.md
+*_GUIDE.md
+Complete_Explanation.md
+Visual_Architecture.md
+What_I_Changed.md
+Quick_Summary.md
+Current_Status_Explanation.md
+How_To_View_Your_Website.md
+COMPLETE_SUMMARY.md
+POST_Form_Implementation_Guide.md
+Hero_Description_POST_Implementation.md
+QUICK_START_TESTING.md
+404_Error_Fix_Guide.md
+Hero_Description_Save_Fix.md
+SERVER_STARTED.md
+
+# Keep only HELP.md and README.md
+!HELP.md
+!README.md
+

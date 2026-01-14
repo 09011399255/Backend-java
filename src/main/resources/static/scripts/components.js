@@ -1,0 +1,47 @@
+/* ===========================
+   REUSABLE COMPONENTS
+   =========================== */
+
+// Navigation Component
+function createNavigation() {
+  const nav = document.getElementById("main-nav");
+
+  nav.innerHTML = `
+        <div class="main-navigation">
+            <div class="container">
+                <div class="nav-container">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        ☰
+                    </button>
+                    
+                    <a href="/" class="nav-logo">
+                        <img src="Images/JJ LOGO 2.png" alt="Just-Java Logo">
+                    </a>
+                    
+                    <ul class="nav-links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#designos">DesignOS</a></li>
+                        <li><a href="#about">About us</a></li>
+                        <li><a href="#insights">Insights</a></li>
+                    </ul>
+                    
+                    <a href="#contact" class="btn btn-primary nav-cta-btn">
+                        <img src="Images/call icon animated.svg" alt="" class="btn-icon">
+                        Book a call
+                    </a>
+                </div>
+            </div>
+        </div>
+    `;
+
+  // Mobile menu toggle
+  const toggleBtn = nav.querySelector(".mobile-menu-toggle");
+  const navLinks = nav.querySelector(".nav-links");
+
+  toggleBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+}
+
+// Initialize navigation on page load
+createNavigation();
